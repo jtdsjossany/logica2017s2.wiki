@@ -1,4 +1,4 @@
-[Teste](https://github.com/jtdsjossany/logica2017s2.wiki.git)
+[Teste](https://github.com/jtdsjossany/logica2017s2/wiki/Teste)
 Welcome to the logica2017s2 wiki!
 
 Este é só um teste!
