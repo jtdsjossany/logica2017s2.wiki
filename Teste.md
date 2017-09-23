@@ -1,1 +1,0 @@
-Esta é uma continuação do teste!
